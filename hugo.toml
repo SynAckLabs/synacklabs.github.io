@@ -1,5 +1,4 @@
 baseURL = "https://synacklabs.github.io/"
-languageCode = "es-es"
 defaultContentLanguage = "es"
 theme = "re-terminal"
 pagination.pagerSize = 5
@@ -22,7 +21,8 @@ pagination.pagerSize = 5
 
 [languages]
   [languages.es]
-    languageName = "Español"
+    label = "Español"
+    locale = "es-ES"
     weight = 1
     
     [languages.es.params]
